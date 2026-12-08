@@ -24,8 +24,8 @@ attributes considered within each region, and Popper learns logical rules for cl
 
 CLICSS is evaluated on NSL KDD, DREBIN 215, and the full DREBIN feature space. The evaluation
 considers predictive performance, scalability, computational cost, and the contribution of the individual
-pipeline components. Results show that CLICSS achieves predictive performance comparable to a De-
-cision Tree baseline while substantially reducing the dimensionality presented to the ILP learner. They
+pipeline components. Results show that CLICSS achieves predictive performance comparable to a Decision
+Tree baseline while substantially reducing the dimensionality presented to the ILP learner. They
 also show that clustering and feature selection are important for scaling ILP to larger feature spaces,
 although rule learning remains the main computational limitation.
 
