@@ -1,4 +1,4 @@
-# M.Sc. Thesis <final title>
+# CLICSS: Scalable and Interpretable Malware Detection Using Inductive Logic Programming
 
 Martim Cruz Silva Jales  
 M.Sc. in Computer Science and Engineering, Instituto Superior Técnico, Universidade de Lisboa, 2026
